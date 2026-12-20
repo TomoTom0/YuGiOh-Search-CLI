@@ -24,7 +24,7 @@
 
 ## Repository Management
 
-（変更内容をここに記載）
+- phase 一覧・現 phase・各 phase の完了条件・次 phase への残件をまとめた `docs/plan/README.md` を追加し、`docs/README.md` の索引に載せた。記録から確定できない点（次 phase の定義・Workers API 計画 Phase 0〜3 の完了有無・ルート CHANGELOG.md の位置づけ）は「不明」と書いて TASK-60・61・62 に起票した（Item 344）
 
 ## Internal Improvements
 
