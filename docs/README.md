@@ -34,11 +34,6 @@
 - `m0-t3-searchcards-filter-spec.md` - M0-T3 仕様確定（SpellEffectType=quick 統一 / searchCards filter 仕様・M2-T2 spec fixture）
 - `feature/` - 技術的負債の記録（PRレビュー指摘・将来改善案・スケール時懸念）
 
-### [plan/](plan/README.md)
-開発計画
-
-- `README.md` - phase 一覧・現 phase・各 phase の完了条件・次 phase の定義 (名称・範囲・完了条件・残件の帰属) と次 phase 以降への残件 (tm ID 付き)。phase の状態・定義・残件が変わったら同じ PR で更新する
-
 ### Cloudflare Workers API
 Web APIのデプロイと運用
 
